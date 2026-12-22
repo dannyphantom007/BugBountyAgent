@@ -1,0 +1,51 @@
+# Private engagement data
+/programs/
+/backups/
+/.playwright-mcp/
+
+# Local application data
+/.obsidian/
+/tracker/
+/BUG-BOUNTY-DASHBOARD.md
+
+# Python CLI and generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+
+# Private reports and evidence
+/*REPORT*.md
+/TRACKER-*.md
+/7shifts-home.png
+
+# Local runtime data
+*.log
+*.har
+*.burp
+*.session
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private project integrations
+/.hermes/plugins/
+/.hermes/skills/hunt-tracker/
+/.opencode/skills/hunt-tracker/
+/.opencode/skills/burp-deep-site-exploration/
+/AGENTS.md

@@ -1,0 +1,13 @@
+
+Analyze the latest OpenCode findings and newly captured Burp traffic.
+
+Identify new resource relationships, authorization boundaries,
+and business logic opportunities.
+
+Compare everything against the existing research tracker.
+Do not repeat completed or rejected tests.
+
+Update the hypothesis backlog and select the single
+highest-value new hypothesis.
+
+Give me the complete manual testing procedure.
