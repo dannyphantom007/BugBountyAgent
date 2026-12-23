@@ -9,6 +9,12 @@ It combines specialized security skills, research prompts, and reusable document
 **Project Status:** Early Development  
 **Focus:** Web Application Security · API Security · Bug Bounty Research
 
+![License](https://img.shields.io/github/license/dannyphantom007/BugBountyAgent)
+![Documentation](https://img.shields.io/badge/Documentation-Available-blue)
+![Architecture](https://img.shields.io/badge/Architecture-Documented-purple)
+![Status](https://img.shields.io/badge/Status-Early%20Development-orange)
+
+
 ---
 
 ## Overview
