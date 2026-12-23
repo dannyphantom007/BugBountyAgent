@@ -26,6 +26,18 @@ Instead of relying solely on automated vulnerability scanners, the framework enc
 
 The researcher remains responsible for testing decisions, execution, and vulnerability validation.
 
+## Architecture
+
+![BugBountyAgent Architecture](docs/images/architecture.png)
+
+BugBountyAgent follows a human-in-the-loop workflow:
+
+1. **OpenCode:** Explores the target application and generates HTTP traffic.
+2. **Hermes Agent:** Analyzes collected traffic and generates prioritized vulnerability hypotheses.
+3. **Security Researcher:** Performs manual testing and validates potential vulnerabilities.
+4. **Validated Findings:** Produces reproducible evidence and technical security reports.
+
+For a detailed explanation, see [Architecture Documentation](docs/architecture.md).
 ## Key Features
 
 ### Specialized Security Skills
