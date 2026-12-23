@@ -38,6 +38,15 @@ BugBountyAgent follows a human-in-the-loop workflow:
 4. **Validated Findings:** Produces reproducible evidence and technical security reports.
 
 For a detailed explanation, see [Architecture Documentation](docs/architecture.md).
+
+## Documentation
+
+| Document | Description |
+|---|---|
+| [Architecture](docs/architecture.md) | System architecture, components, and their responsibilities. |
+| [Research Workflow](docs/workflow.md) | Step-by-step security research workflow, from exploration to manual validation. |
+
+
 ## Key Features
 
 ### Specialized Security Skills
